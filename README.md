@@ -1,4 +1,4 @@
-# 🎅 SantaTap – Christmas Desktop Animation
+# 🎅 SantaNova – Christmas Desktop Animation
 
 A festive Christmas animation application developed for macOS using Swift and native Apple frameworks.
 
