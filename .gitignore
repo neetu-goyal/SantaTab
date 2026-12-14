@@ -1,0 +1,12 @@
+cat > .gitignore <<'EOF'
+# Compiled application
+SantaTapApp
+
+# macOS system files
+.DS_Store
+
+# Xcode and Swift build files
+.build/
+DerivedData/
+*.xcuserstate
+EOF
