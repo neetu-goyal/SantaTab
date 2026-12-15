@@ -1,12 +1,12 @@
-# 🎅 SantaNova – Christmas Desktop Animation
+# 🎅 SantaTab – Christmas Desktop Animation
 
 A festive Christmas animation application developed for macOS using Swift and native Apple frameworks.
 
-SantaTap brings Christmas magic to the desktop with an animated Santa Claus, a flying sleigh, galloping reindeer, falling snow, and golden magical effects.
+SantaTab brings Christmas magic to the desktop with an animated Santa Claus, a flying sleigh, galloping reindeer, falling snow, and golden magical effects.
 
 ## 🎄 Project Overview
 
-SantaTap is a programmatically developed desktop animation project. It uses Swift, AppKit, QuartzCore, and Core Graphics to create animated characters and visual effects.
+SantaTab is a programmatically developed desktop animation project. It uses Swift, AppKit, QuartzCore, and Core Graphics to create animated characters and visual effects.
 
 The project focuses on combining object-oriented programming, mathematical movement, procedural drawing, and Core Animation.
 
